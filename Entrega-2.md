@@ -1,0 +1,33 @@
+# Entrega 2
+## Nuevas Funcionalidades
+* Carga de presupuesto a una orden de reparación
+* Aprobación del presupuesto por parte del cliente
+* Cerrar sesión
+
+## Funcionalidades Existentes
+* Ingresar al sistema E-Fix
+* Crear una orden de reparación
+* Visualizar todas las órdenes
+* Buscar una orden
+* Visualizar la información de una orden
+* Cambiar el estado de una orden
+
+## Modificaciones/Mejoras
+* Ahora el Ingreso al sistema E-Fix maneja sesiones. No se pueden visualizar o hacer modificaciones en los datos si el usuario no se encuentra identificado. También se extendió esta funcionalidad con la posibilidad de cerrar sesión.
+* Se desacopló la carga de presupuesto en un nuevo componente. Ahora se puede enviar el presupuesto, junto al diagnóstico y el costo de la reparación.
+* Mejoras visuales en las cajas con información de una orden, y en la información completa de las mismas.
+
+## Casos de uso
+![](https://raw.github.com/CamilaSosa96/e-fix-doc/master/./casosdeuso.jpg)
+* **Ingresar al sistema E-Fix:** El técnico puede ingresar al sistema desde la pantalla de Log In, ingresando su usuario y contraseña. Si los datos son erróneos, se notifica al usuario al respecto.
+* **Crear una orden de reparación:** Desde la pantalla de inicio, el técnico puede seleccionar la opción "Crear orden", la cual lo llevará a una pantalla en donde debe ingresar los datos correspondientes: 
+    * Nombre, DNI e e-mail del cliente.
+    * Tipo, marca, modelo y falla inicial del producto.
+Es necesario completar todos los campos para que la orden pueda ser creada.
+* **Ver todas las ordenes:** Desde la pantalla de inicio, el técnico puede seleccionar la opción "Ver todas las ordenes" que le mostrará una lista con todas las ordenes de reparación que se encuentran almacenadas en la base de datos del sistema.
+* **Buscar una orden:** Desde la barra de navegación de la aplicación, es posible buscar una orden por su e-mail, ingresando un texto y tocando la lupa a la derecha de dicha barra para realizar la búsqueda. Se mostrará una lista de resultados, que son las órdenes cuyo e-mail contengan total o parcialmente el texto ingresado para la búsqueda.
+* **Ver la información de una orden:** Desde las pantallas en las que se visualizan las órdenes, es posible mostrar toda la información de una orden, presionando su botón "Ver Info". Esto levantará una ventana con toda la información de la orden ingresada por el técnico a la hora de su creación, y además mostrará el ID de dicha orden (auto-generado por la base de datos) y el estado actual de la orden, junto a la fecha que fue modificado por última vez el mismo.
+* **Cambiar el estado de una orden:** Desde las pantallas en las que se visualizan las órdenes, es posible cambiar el estado de una orden, presionando su botón "Cambiar estado". Esto nos llevará a una ventana en donde a través de un selector, es posible elegir a qué estado queremos cambiar, y con un botón "Aceptar" para aplicar y guardar este cambio.
+
+## Arquitectura
+![](https://raw.github.com/CamilaSosa96/e-fix-doc/master/./arquitectura.jpg)
