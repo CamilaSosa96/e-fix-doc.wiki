@@ -18,7 +18,7 @@
 * Mejoras visuales en las cajas con información de una orden, y en la información completa de las mismas.
 
 ## Casos de uso
-![](https://raw.github.com/CamilaSosa96/e-fix-doc/master/./casosdeuso.jpg)
+![](https://raw.github.com/CamilaSosa96/e-fix-doc/master/./casosdeusov2.jpg)
 * **Ingresar al sistema E-Fix:** El técnico puede ingresar al sistema desde la pantalla de Log In, ingresando su usuario y contraseña. Si los datos son erróneos, se notifica al usuario al respecto.
 * **Crear una orden de reparación:** Desde la pantalla de inicio, el técnico puede seleccionar la opción "Crear orden", la cual lo llevará a una pantalla en donde debe ingresar los datos correspondientes: 
     * Nombre, DNI e e-mail del cliente.
