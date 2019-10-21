@@ -15,7 +15,9 @@
 ## Modificaciones/Mejoras
 * Ahora el Ingreso al sistema E-Fix maneja sesiones. No se pueden visualizar o hacer modificaciones en los datos si el usuario no se encuentra identificado. También se extendió esta funcionalidad con la posibilidad de cerrar sesión.
 * Se desacopló la carga de presupuesto en un nuevo componente. Ahora se puede enviar el presupuesto, junto al diagnóstico y el costo de la reparación.
-* Mejoras visuales en las cajas con información de una orden, y en la información completa de las mismas.
+* Mejoras visuales en las cajas con información de una orden, y en sus Pop ups: Pantalla de información, Pantalla de carga de presupuesto y pantalla de cambio de estado. También en pantalla de creación de orden.
+* Se agrego una pantalla para las rutas inexistentes, que te da la posibilidad de volver al login/home.
+* Si se trata de acceder a la pantalla de login, estando logueado, se redirige a home.
 
 ## Casos de uso
 ![](https://raw.github.com/CamilaSosa96/e-fix-doc/master/./casosdeusov2.jpg)
