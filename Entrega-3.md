@@ -1,0 +1,39 @@
+# Entrega 3
+## Nuevas Funcionalidades
+* Cuenta de usuario 'Admin'
+* Dar de alta usuarios técnicos
+
+## Funcionalidades Existentes
+* Ingresar al sistema E-Fix
+* Cerrar sesión
+* Crear una orden de reparación
+* Visualizar todas las órdenes
+* Buscar una orden
+* Visualizar la información de una orden
+* Cambiar el estado de una orden
+* Carga de presupuesto a una orden de reparación
+* Aprobación del presupuesto por parte del cliente
+
+## Modificaciones/Mejoras
+* Una órden de reparación está asociada a el usuario (técnico) que la haya creado.
+* Permisos: Los usuarios sólo pueden modificar (Cargar presupuesto / cambiar estado) de las órdenes que les pertenecen (a excepción del usuario 'Admin').
+* Ahora las contraseñas se guardan cifradas en la base de datos. También 'Usuario' y 'Contraseña' son case sensitive a la hora de identificarse en el sistema.
+* El tipo de 'DNI' en una orden fue cambiado a String.
+
+## Casos de uso
+Actualizar Link -> ![](https://raw.github.com/Camila!!Sosa96/e-fix-doc/master/./casosdeusov2.jpg)
+* **Ingresar al sistema E-Fix:** El técnico puede ingresar al sistema desde la pantalla de Log In, ingresando su usuario y contraseña. Si los datos son erróneos, se notifica al usuario al respecto.
+* **Cerrar sesión:** El técnico puede cerrar la sesión utilizando el botón 'Salir' que se encuentra en la barra de navegación de la aplicación, esto lo llevará a la pantalla de ingreso.
+* **Crear una orden de reparación:** Desde la pantalla de inicio, el técnico puede seleccionar la opción "Crear orden", la cual lo llevará a una pantalla en donde debe ingresar los datos correspondientes: 
+    * Nombre, DNI e e-mail del cliente.
+    * Tipo, marca, modelo y falla inicial del producto.
+Es necesario completar todos los campos para que la orden pueda ser creada.
+* **Ver todas las ordenes:** Desde la pantalla de inicio, el técnico puede seleccionar la opción "Ver todas las ordenes" que le mostrará una lista con todas las ordenes de reparación que se encuentran almacenadas en la base de datos del sistema.
+* **Buscar una orden:** Desde la barra de navegación de la aplicación, es posible buscar una orden por su e-mail, ingresando un texto y tocando la lupa a la derecha de dicha barra para realizar la búsqueda. Se mostrará una lista de resultados, que son las órdenes cuyo e-mail contengan total o parcialmente el texto ingresado para la búsqueda.
+* **Ver la información de una orden:** Desde las pantallas en las que se visualizan las órdenes, es posible mostrar toda la información de una orden, presionando su botón "Ver Información". Esto levantará una ventana con toda la información de la orden ingresada por el técnico a la hora de su creación, y además mostrará el ID de dicha orden (auto-generado por la base de datos) y el estado actual de la orden, junto a la fecha que fue modificado por última vez el mismo.
+* **Cambiar el estado de una orden:** Desde las pantallas en las que se visualizan las órdenes, es posible cambiar el estado de una orden, presionando su botón "Cambiar estado". Esto nos llevará a una ventana en donde a través de un selector, es posible elegir a qué estado queremos cambiar, y con un botón "Aceptar" para aplicar y guardar este cambio.
+* **Cargar el presupuesto de una orden:** Desde las pantallas en las que se visualizan las órdenes, es posible cargar el presupuesto de una orden, presionando su botón "Cargar presupuesto". Esto nos llevará a una ventana en donde se podrá ingresar el diagnóstico del producto a reparar, y cuánto costaría su reparación. Al presionar "Aceptar", el estado de la orden cambiará a "Esperando aprobación de presupuesto" y los datos anteriormente ingresados se guardaran en la información de la orden.
+* **Aprobar reparación:** El cliente podrá aprobar o no una reparación, accediendo a un url con el formato "/budget/id/dni", en donde 'id' es el número de orden, y 'dni' el número de DNI del cliente. Al acceder a esta pantalla se le informará al cliente la falla del producto y el costo que tendría la reparación. El cliente puede presionar el botón 'Aceptar' para cambiar el estado de la orden a 'En reparación', o bien 'Rechazar' para cambiar el estado de la orden a 'Listo para retirar sin reparar'.
+
+## Arquitectura
+![](https://raw.github.com/CamilaSosa96/e-fix-doc/master/./arquitectura.jpg)
