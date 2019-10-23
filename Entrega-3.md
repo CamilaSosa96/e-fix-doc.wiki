@@ -19,6 +19,10 @@
 * Permisos: Los usuarios sólo pueden modificar (Cargar presupuesto / cambiar estado) de las órdenes que les pertenecen (a excepción del usuario 'Admin').
 * Ahora las contraseñas se guardan cifradas en la base de datos. También 'Usuario' y 'Contraseña' son case sensitive a la hora de identificarse en el sistema.
 * El tipo de 'DNI' en una orden fue cambiado a String.
+* Pantalla para cuando se trata de acceder al presupuesto de una orden que no existe.
+* Diálogo de confirmación de la decisión del usuario al momento de aprobar una reparación.
+* Alerta de advertencia si se trata de cargar un presupuesto con alguno de los dos campos vacíos.
+* Mejoras en las vistas de pantalla de carga de presupuesto, pantalla de cambio de estado y pantalla de aprobación de presupuesto.
 
 ## Casos de uso
 Actualizar Link -> ![](https://raw.github.com/Camila!!Sosa96/e-fix-doc/master/./casosdeusov2.jpg)
