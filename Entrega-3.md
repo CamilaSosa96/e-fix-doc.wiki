@@ -22,7 +22,7 @@
 * Pantalla para cuando se trata de acceder al presupuesto de una orden que no existe.
 * Diálogo de confirmación de la decisión del usuario al momento de aprobar una reparación.
 * Alerta de advertencia si se trata de cargar un presupuesto con alguno de los dos campos vacíos.
-* Mejoras en las vistas de pantalla de carga de presupuesto, pantalla de cambio de estado y pantalla de aprobación de presupuesto.
+* Mejoras en las vistas de pantalla de carga de presupuesto, pantalla de cambio de estado, pantalla de ruta inválida y pantalla de aprobación de presupuesto.
 
 ## Casos de uso
 ![](https://raw.github.com/CamilaSosa96/e-fix-doc/master/./casosdeusov3.png)
