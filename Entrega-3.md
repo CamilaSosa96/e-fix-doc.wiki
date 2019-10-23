@@ -26,6 +26,8 @@
 
 ## Casos de uso
 Actualizar Link -> ![](https://raw.github.com/Camila!!Sosa96/e-fix-doc/master/./casosdeusov2.jpg)
+* **[NUEVO] Usuario Admin:** Se puede ingresar a la cuenta de usuario admin a través de [Usuario: Admin, Contraseña: root]. Este usuario tiene todos los permisos sobre cualquier orden y también puede dar de alta usuarios regulares. 
+* **[NUEVO] Crear Usuario:** El usuario Admin puede dar de alta a un usuario regular, utilizando el botón 'Crear nuevo usuario' que se presenta en la pantalla de inicio. Se levantará una ventana en donde se deberán ingresar el nombre de usuario y la contraseña del nuevo usuario a crear. Luego presionar el botón 'Crear' para hacer efectiva el alta.
 * **Ingresar al sistema E-Fix:** El técnico puede ingresar al sistema desde la pantalla de Log In, ingresando su usuario y contraseña. Si los datos son erróneos, se notifica al usuario al respecto.
 * **Cerrar sesión:** El técnico puede cerrar la sesión utilizando el botón 'Salir' que se encuentra en la barra de navegación de la aplicación, esto lo llevará a la pantalla de ingreso.
 * **Crear una orden de reparación:** Desde la pantalla de inicio, el técnico puede seleccionar la opción "Crear orden", la cual lo llevará a una pantalla en donde debe ingresar los datos correspondientes: 
