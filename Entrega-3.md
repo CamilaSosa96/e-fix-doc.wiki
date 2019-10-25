@@ -2,6 +2,8 @@
 ## Nuevas Funcionalidades
 * Cuenta de usuario 'Admin'
 * Dar de alta usuarios técnicos
+* Cambiar contraseña
+* Cambiar contraseña de otros usuarios (desde Admin)
 
 ## Funcionalidades Existentes
 * Ingresar al sistema E-Fix
