@@ -22,14 +22,16 @@
 * Pantalla para cuando se trata de acceder al presupuesto de una orden que no existe.
 * Diálogo de confirmación de la decisión del usuario al momento de aprobar una reparación.
 * Alerta de advertencia si se trata de cargar un presupuesto con alguno de los dos campos vacíos.
-* Mejoras en las vistas de pantalla de carga de presupuesto, pantalla de cambio de estado, pantalla de ruta inválida y pantalla de aprobación de presupuesto.
+* Mejoras en las vistas de pantalla de carga de presupuesto, pantalla de cambio de estado, pantalla de ruta inválida, alertas y pantalla de aprobación de presupuesto.
 
 ## Casos de uso
 ![](https://raw.github.com/CamilaSosa96/e-fix-doc/master/./casosdeusov3.png)
 * **[NUEVO] Usuario Admin:** Se puede ingresar a la cuenta de usuario admin a través de [Usuario: Admin, Contraseña: root]. Este usuario tiene todos los permisos sobre cualquier orden y también puede dar de alta usuarios regulares. 
 * **[NUEVO] Crear Usuario:** El usuario Admin puede dar de alta a un usuario regular, utilizando el botón 'Crear nuevo usuario' que se presenta en la pantalla de inicio. Se levantará una ventana en donde se deberán ingresar el nombre de usuario y la contraseña del nuevo usuario a crear. Luego presionar el botón 'Crear' para hacer efectiva el alta.
+* **[NUEVO] Cambiar contraseña:** Un usuario puede cambiar su contraseña presionando el botón con el ícono de llave que se encuentra en el lado derecho de la barra de herramientas. Se levantará una ventana en dónde deberá ingresar su contraseña actual, y dos veces su nueva contraseña. Si los datos son correctos, se lo llevará a la pantalla de log in para que inicie sesión con su nueva contraseña.
+* **[NUEVO] Cambiar contraseña de otro usuario:** El usuario Admin puede cambiar la otro usuario desde la pantalla de cambio de contraseña. Allí tendrá un componente extra en donde se encuentra esta funcionalidad. Deberá ingresar su contraseña, el nombre del usuario a realizar el cambio, y la contraseña nueva de este. Si los datos son correctos será notificado al respecto. También se le notificará si es que el usuario no existe.
 * **Ingresar al sistema E-Fix:** El técnico puede ingresar al sistema desde la pantalla de Log In, ingresando su usuario y contraseña. Si los datos son erróneos, se notifica al usuario al respecto.
-* **Cerrar sesión:** El técnico puede cerrar la sesión utilizando el botón 'Salir' que se encuentra en la barra de navegación de la aplicación, esto lo llevará a la pantalla de ingreso.
+* **Cerrar sesión:** El técnico puede cerrar la sesión utilizando el botón 'Log Out' que se encuentra en la barra de navegación de la aplicación, esto lo llevará a la pantalla de ingreso.
 * **Crear una orden de reparación:** Desde la pantalla de inicio, el técnico puede seleccionar la opción "Crear orden", la cual lo llevará a una pantalla en donde debe ingresar los datos correspondientes: 
     * Nombre, DNI e e-mail del cliente.
     * Tipo, marca, modelo y falla inicial del producto.
