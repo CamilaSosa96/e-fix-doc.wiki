@@ -18,6 +18,3 @@ Es necesario completar todos los campos para que la orden pueda ser creada.
 * **Buscar una orden:** Desde la barra de navegación de la aplicación, es posible buscar una orden por su e-mail, ingresando un texto y tocando la lupa a la derecha de dicha barra para realizar la búsqueda. Se mostrará una lista de resultados, que son las órdenes cuyo e-mail contengan total o parcialmente el texto ingresado para la búsqueda.
 * **Ver la información de una orden:** Desde las pantallas en las que se visualizan las órdenes, es posible mostrar toda la información de una orden, presionando su botón "Ver Info". Esto levantará una ventana con toda la información de la orden ingresada por el técnico a la hora de su creación, y además mostrará el ID de dicha orden (auto-generado por la base de datos) y el estado actual de la orden, junto a la fecha que fue modificado por última vez el mismo.
 * **Cambiar el estado de una orden:** Desde las pantallas en las que se visualizan las órdenes, es posible cambiar el estado de una orden, presionando su botón "Cambiar estado". Esto nos llevará a una ventana en donde a través de un selector, es posible elegir a qué estado queremos cambiar, y con un botón "Aceptar" para aplicar y guardar este cambio.
-
-## Arquitectura
-![](https://raw.github.com/CamilaSosa96/e-fix-doc/master/./arquitectura.jpg)
