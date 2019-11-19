@@ -1,6 +1,8 @@
 # Entrega 4
 ## Nuevas Funcionalidades
----completar----
+* Autorizar envío de mail (desde Admin)
+* Editar preferencias de envio (desde Admin)
+* Editar información (desde Admin) 
 
 ## Funcionalidades Existentes
 * Ingresar al sistema E-Fix
@@ -17,10 +19,13 @@
 * Cambiar contraseña de otros usuarios (desde Admin)
 
 ## Modificaciones/Mejoras
----- completar ----
+* Ahora la creación, cambio de estado y envío de presupuesto de una orden, envían un correo al cliente notificando esta actualización (siempre y cuando el envío de email haya sido autori)
 
 ## Casos de uso
 ![](https://raw.github.com/CamilaSosa96/e-fix-doc/master/./actualizarimagen.png)
+* **[NUEVO] Autorizar envío de mail:** El usuario Admin puede autorizar a E-FIX a enviar correos a los clientes cuando se actualicen los estados de sus órdenes. Desde la barra de herramientas, seleccionar el ícono de 'configuración'. En la pantalla de configuración, seleccionar 'Autorizar correo para envío de mail'. Allí se encuentra la funcionalidad y el instructivo para que el administrador autorize a E-FIX a usar una cuenta de gmail. 
+* **Editar preferencias de envío:** El Admin puede elegir qué actualizaciones de estado se le notifiquen al cliente. Desde la pantalla de configuración, puede seleccionar una serie de casillas con los distintos estados que puede tener una orden. Si la casilla está tildada, significa que se le notificará al cliente cuando su orden esté en dicho estado.
+* **[NUEVO] Editar información:** Desde la pantalla de configuración, el usuario Admin puede editar la información de la empresa (nombre, correo electrónico y teléfono), esta información será utilizada en los correos que se le envien a los clientes.
 * **Usuario Admin:** Se puede ingresar a la cuenta de usuario admin a través de [Usuario: Admin, Contraseña: root]. Este usuario tiene todos los permisos sobre cualquier orden y también puede dar de alta usuarios regulares. 
 * **Crear Usuario:** El usuario Admin puede dar de alta a un usuario regular, utilizando el botón 'Crear nuevo usuario' que se presenta en la pantalla de inicio. Se levantará una ventana en donde se deberán ingresar el nombre de usuario y la contraseña del nuevo usuario a crear. Luego presionar el botón 'Crear' para hacer efectiva el alta.
 * **Cambiar contraseña:** Un usuario puede cambiar su contraseña presionando el botón con el ícono de llave que se encuentra en el lado derecho de la barra de herramientas. Se levantará una ventana en dónde deberá ingresar su contraseña actual, y dos veces su nueva contraseña. Si los datos son correctos, se lo llevará a la pantalla de log in para que inicie sesión con su nueva contraseña.
