@@ -22,7 +22,7 @@
 * Ahora la creación, cambio de estado y envío de presupuesto de una orden, envían un correo al cliente notificando esta actualización (siempre y cuando el envío de email haya sido autori)
 
 ## Casos de uso
-![](https://raw.github.com/CamilaSosa96/e-fix-doc/master/./actualizarimagen.png)
+![](https://raw.github.com/CamilaSosa96/e-fix-doc/master/./casosdeusov4.png)
 * **[NUEVO] Autorizar envío de mail:** El usuario Admin puede autorizar a E-FIX a enviar correos a los clientes cuando se actualicen los estados de sus órdenes. Desde la barra de herramientas, seleccionar el ícono de 'configuración'. En la pantalla de configuración, seleccionar 'Autorizar correo para envío de mail'. Allí se encuentra la funcionalidad y el instructivo para que el administrador autorize a E-FIX a usar una cuenta de gmail. 
 * **[NUEVO] Editar preferencias de envío:** El Admin puede elegir qué actualizaciones de estado se le notifiquen al cliente. Desde la pantalla de configuración, puede seleccionar una serie de casillas con los distintos estados que puede tener una orden. Si la casilla está tildada, significa que se le notificará al cliente cuando su orden esté en dicho estado.
 * **[NUEVO] Editar información:** Desde la pantalla de configuración, el usuario Admin puede editar la información de la empresa (nombre, correo electrónico y teléfono), esta información será utilizada en los correos que se le envien a los clientes.
