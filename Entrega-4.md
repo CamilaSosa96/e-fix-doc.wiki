@@ -19,7 +19,7 @@
 * Cambiar contraseña de otros usuarios (desde Admin)
 
 ## Modificaciones/Mejoras
-* Ahora la creación, cambio de estado y envío de presupuesto de una orden, envían un correo al cliente notificando esta actualización (siempre y cuando el envío de email haya sido autori)
+* Ahora la creación, cambio de estado y envío de presupuesto de una orden, envían un correo al cliente notificando esta actualización (siempre y cuando el envío de email haya sido autorido)
 
 ## Casos de uso
 ![](https://raw.github.com/CamilaSosa96/e-fix-doc/master/./casosdeusov4.png)
